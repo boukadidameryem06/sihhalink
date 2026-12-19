@@ -1,0 +1,14 @@
+SIHHALINK — PROTOTYPE PEDAGOGIQUE EMSI
+
+Lancement :
+1. Décompresser le ZIP.
+2. Ouvrir index.html avec Chrome, Edge ou Firefox.
+3. Tester les menus, la demande de rendez-vous et la sélection de fichiers.
+
+Technologies : HTML5, CSS3 et JavaScript (pas Java).
+Les rendez-vous et les noms de fichiers sont conservés dans le localStorage du navigateur.
+La téléconsultation est une simulation : aucun appel vidéo/audio réel.
+Les profils médecins sont fictifs. N'utilisez aucune donnée médicale réelle.
+
+Ce prototype n'est pas un dispositif médical, ne donne aucun diagnostic et ne remplace pas un professionnel.
+Avant un usage réel, il faudrait notamment un backend, une authentification robuste, des contrôles d'accès, du chiffrement, un hébergement adapté, des validations médicales et la conformité aux règles marocaines applicables.
